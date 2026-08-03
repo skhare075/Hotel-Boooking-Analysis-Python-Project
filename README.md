@@ -16,7 +16,7 @@ In recent years, both City Hotel and Resort Hotel have been facing high cancella
 2. How can hotel reservation cancellations be minimized?
 3. How can hotels make informed pricing and promotional decisions?
 
-## Hypotheses
+## Hypothesis
 - Cancellation rates increase with higher prices.
 - Longer waiting lists are associated with more frequent cancellations.
 - Offline travel agents contribute more to reservations than online channels.
